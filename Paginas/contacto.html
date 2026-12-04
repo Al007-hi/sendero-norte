@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- =====================================================================
+         1. METADATOS Y HOJAS DE ESTILO
+         ===================================================================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Sendero Norte</title>
+    <meta name="description" content="Formulario de contacto técnico y consultas del proyecto Sendero Norte.">
+
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/estilos-formulario.css">
+</head>
+<body>
+
+    <!-- =====================================================================
+         2. ACCESIBILIDAD: ENLACE DE SALTO AL CONTENIDO
+         ===================================================================== -->
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- =====================================================================
+         3. CABECERA Y MENÚ DE NAVEGACIÓN UNIFICADO
+         ===================================================================== -->
+    <header>
+        <h1>Sendero Norte</h1>
+        <p>Autosuficiencia técnica y divulgación responsable en la naturaleza</p>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="equipo.html">Equipo</a></li>
+                <li><a href="comparativa-acero.html">Comparativa de Aceros</a></li>
+                <li><a href="equipamiento-alta.html">Nuevo Equipo</a></li>
+                <li><a href="contacto.html" class="menu-activo" aria-current="page">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- =====================================================================
+         4. CONTENIDO PRINCIPAL: FORMULARIO DE CONTACTO (Tema 4.1)
+         ===================================================================== -->
+    <main id="contenido-principal">
+        <section>
+            <h2>Formulario de Contacto Técnico</h2>
+            <p>Envíanos tus consultas sobre mantenimiento de herramientas, técnicas de monte o sugerencias de contenido:</p>
+
+            <form id="form-contacto" action="#" method="post" class="formulario-contacto" novalidate>
+
+                <!-- Bloque 1: Datos de contacto -->
+                <fieldset>
+                    <legend>Datos personales</legend>
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre y apellidos <span class="req">*</span></label>
+                        <input type="text" id="nombre" name="nombre" required minlength="3" aria-describedby="nombre_error">
+                        <span id="nombre_error" class="error-msg" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo electrónico <span class="req">*</span></label>
+                        <input type="email" id="email" name="email" required placeholder="usuario@ejemplo.com" aria-describedby="email_help email_error">
+                        <small id="email_help" class="help-text">Ej: usuario@ejemplo.com</small>
+                        <span id="email_error" class="error-msg" aria-live="polite"></span>
+                    </div>
+                </fieldset>
+
+                <!-- Bloque 2: Consulta -->
+                <fieldset>
+                    <legend>Detalle de la consulta</legend>
+
+                    <div class="form-group">
+                        <label for="experiencia">Nivel de experiencia en montaña <span class="req">*</span></label>
+                        <select id="experiencia" name="experiencia" required aria-describedby="experiencia_error">
+                            <option value="">Selecciona una opción</option>
+                            <option value="iniciacion">Iniciación</option>
+                            <option value="intermedio">Intermedio</option>
+                            <option value="avanzado">Avanzado</option>
+                        </select>
+                        <span id="experiencia_error" class="error-msg" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Consulta técnica (mínimo 15 caracteres) <span class="req">*</span></label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required minlength="15" aria-describedby="mensaje_error"></textarea>
+                        <span id="mensaje_error" class="error-msg" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label for="privacidad">
+                            <input type="checkbox" id="privacidad" name="privacidad" required aria-describedby="privacidad_error">
+                            He leído y acepto el tratamiento de datos para la gestión de la consulta. <span class="req">*</span>
+                        </label>
+                        <span id="privacidad_error" class="error-msg" aria-live="polite"></span>
+                    </div>
+                </fieldset>
+
+                <!-- Botonera -->
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                    <button type="reset" class="btn btn-secondary">Limpiar</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- =====================================================================
+         5. PIE DE PÁGINA COMÚN
+         ===================================================================== -->
+    <footer>
+        <p>&copy; 2026 Sendero Norte - Proyecto LMSGI (1.º ASIX) | <a href="contacto.html">Contacto</a></p>
+    </footer>
+
+    <script src="../js/validacion.js"></script>
+</body>
+</html>

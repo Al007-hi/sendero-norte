@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- =====================================================================
+       1. METADATOS Y HOJAS DE ESTILO
+       ===================================================================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edición de Equipamiento - Sendero Norte</title>
+  <meta name="description" content="Formulario de modificación de ficha técnica de equipamiento en Sendero Norte.">
+
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="../css/estilos-formulario.css">
+</head>
+<body>
+
+  <!-- =====================================================================
+       2. ACCESIBILIDAD: ENLACE DE SALTO AL CONTENIDO
+       ===================================================================== -->
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- =====================================================================
+       3. CABECERA Y MENÚ DE NAVEGACIÓN UNIFICADO
+       ===================================================================== -->
+  <header>
+    <h1>Sendero Norte</h1>
+    <p>Autosuficiencia técnica y divulgación responsable en la naturaleza</p>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="comparativa-acero.html">Comparativa de Aceros</a></li>
+        <li><a href="equipamiento-alta.html">Nuevo Equipo</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- =====================================================================
+       4. CONTENIDO PRINCIPAL: FORMULARIO DE EDICIÓN (Tema 4.1)
+       ===================================================================== -->
+  <main id="contenido-principal">
+    <h2>Modificación de Ficha: REF-101</h2>
+    <p class="intro">Edita los parámetros técnicos del equipo seleccionado.</p>
+
+    <form id="form-gear-edicion" action="#" method="POST" novalidate>
+
+      <!-- Bloque 1: Identificación (SKU no modificable con readonly) -->
+      <fieldset>
+        <legend>Identificación y Clasificación</legend>
+
+        <div class="form-group">
+          <label for="item_id">Código SKU / ID (No modificable)</label>
+          <input type="text" id="item_id" name="item_id" value="REF-101" readonly class="input-readonly">
+          <small class="help-text">El identificador no puede modificarse una vez registrado.</small>
+        </div>
+
+        <div class="form-group">
+          <label for="name">Nombre del elemento <span class="req">*</span></label>
+          <input 
+            type="text" 
+            id="name" 
+            name="name" 
+            required 
+            minlength="3" 
+            maxlength="60" 
+            value="Tarp Silnylon 3x3m Reforzado"
+            aria-describedby="name_error">
+          <span id="name_error" class="error-msg" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="category">Categoría principal <span class="req">*</span></label>
+          <select id="category" name="category" required aria-describedby="category_error">
+            <option value="corte">Filos y Herramientas (Corte)</option>
+            <option value="fuego">Ignición y Fuego</option>
+            <option value="refugio" selected>Refugio y Descanso (Tarp/Hamaca)</option>
+            <option value="cocina_agua">Cocina y Tratamiento de Agua</option>
+            <option value="primeros_auxilios">Primeros Auxilios y Seguridad</option>
+          </select>
+          <span id="category_error" class="error-msg" aria-live="polite"></span>
+        </div>
+      </fieldset>
+
+      <!-- Bloque 2: Especificaciones de Carga y Ruta -->
+      <fieldset>
+        <legend>Especificaciones de Carga y Ruta</legend>
+
+        <div class="form-group">
+          <label for="weight_g">Peso unitario (en gramos) <span class="req">*</span></label>
+          <input 
+            type="number" 
+            id="weight_g" 
+            name="weight_g" 
+            required 
+            min="1" 
+            max="25000" 
+            step="1" 
+            value="680"
+            aria-describedby="weight_g_error">
+          <span id="weight_g_error" class="error-msg" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <span class="label-heading">Nivel de prioridad <span class="req">*</span></span>
+          <div class="radio-group">
+            <label><input type="radio" name="priority" value="esencial" checked required> Esencial (Supervivencia base)</label>
+            <label><input type="radio" name="priority" value="recomendado"> Recomendado</label>
+            <label><input type="radio" name="priority" value="opcional"> Opcional / Confort</label>
+          </div>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label for="packable">
+            <input type="checkbox" id="packable" name="packable" checked>
+            Contabilizar dentro de la mochila principal
+          </label>
+        </div>
+
+        <div class="form-group">
+          <label for="acquisition_date">Fecha de adquisición</label>
+          <input type="date" id="acquisition_date" name="acquisition_date" value="2026-04-12" max="2026-11-13">
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Observaciones / Mantenimiento</label>
+          <textarea id="notes" name="notes" rows="4" maxlength="300">Incluye 8 vientos reflectantes de dyneema y sellado de costuras con silicona líquida.</textarea>
+        </div>
+      </fieldset>
+
+      <!-- Botonera de acción -->
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Guardar Cambios</button>
+        <a href="equipo.html" class="btn btn-secondary">Cancelar</a>
+      </div>
+    </form>
+  </main>
+
+  <!-- =====================================================================
+       5. PIE DE PÁGINA COMÚN
+       ===================================================================== -->
+  <footer>
+    <p>&copy; 2026 Sendero Norte - Proyecto LMSGI (1.º ASIX) | <a href="contacto.html">Contacto</a></p>
+  </footer>
+
+  <script src="../js/validacion.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- =====================================================================
+         1. METADATOS BÁSICOS Y HOJA DE ESTILOS (Actividad C3)
+         ===================================================================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparativa de Aceros - Sendero Norte</title>
+    <meta name="description" content="Tabla técnica comparativa de aceros para herramientas de corte en actividades al aire libre.">
+
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+    <!-- =====================================================================
+         2. ACCESIBILIDAD: ENLACE DE SALTO AL CONTENIDO
+         ===================================================================== -->
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- =====================================================================
+         3. CABECERA Y MENÚ DE NAVEGACIÓN UNIFICADO
+         ===================================================================== -->
+    <header>
+        <h1>Sendero Norte</h1>
+        <p>Autosuficiencia técnica y divulgación responsable en la naturaleza</p>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="equipo.html">Equipo</a></li>
+                <li><a href="comparativa-acero.html" class="menu-activo" aria-current="page">Comparativa de Aceros</a></li>
+                <li><a href="equipamiento-alta.html">Nuevo Equipo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- =====================================================================
+         4. CONTENIDO PRINCIPAL: TABLA ACCESIBLE (Actividad C1 y Tema 3.1)
+         ===================================================================== -->
+    <main id="contenido-principal">
+        <section>
+            <h2>Comparativa Técnica de Aceros para Cuchillería</h2>
+            <p>Relación de propiedades mecánicas, dureza y mantenimiento en campo de las principales aleaciones:</p>
+
+            <!-- Contenedor con tabindex="0" para permitir desplazamiento horizontal con teclado -->
+            <div class="tabla-responsive" tabindex="0" role="region" aria-label="Tabla comparativa de aceros">
+                <table class="tabla-tecnica">
+                    <!-- Título descriptivo de la tabla para lectores de pantalla -->
+                    <caption>Propiedades mecánicas y dureza Rockwell de aceros de corte</caption>
+
+                    <!-- Encabezados de columna (scope="col") -->
+                    <thead>
+                        <tr>
+                            <th scope="col">Acero</th>
+                            <th scope="col">Tipo de Aleación</th>
+                            <th scope="col">Dureza (HRC)</th>
+                            <th scope="col">Retención de Filo</th>
+                            <th scope="col">Resistencia al Óxido</th>
+                            <th scope="col">Afilado en Monte</th>
+                        </tr>
+                    </thead>
+
+                    <!-- Cuerpo de datos: primera celda de cada fila como th scope="row" -->
+                    <tbody>
+                        <tr>
+                            <th scope="row">Carbono 1095</th>
+                            <td tabindex="0">Al carbono sin alear</td>
+                            <td tabindex="0">56 - 58</td>
+                            <td tabindex="0">Media</td>
+                            <td tabindex="0">Baja (requiere secado y aceite)</td>
+                            <td tabindex="0">Muy sencillo (piedras de grano fino)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Sandvik 14C28N</th>
+                            <td tabindex="0">Inoxidable sueco</td>
+                            <td tabindex="0">58 - 60</td>
+                            <td tabindex="0">Media - Alta</td>
+                            <td tabindex="0">Excelente (alta resistencia al agua)</td>
+                            <td tabindex="0">Sencillo (placa cerámica o diamante)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Acero D2</th>
+                            <td tabindex="0">Semi-inoxidable para herramientas</td>
+                            <td tabindex="0">59 - 61</td>
+                            <td tabindex="0">Muy Alta</td>
+                            <td tabindex="0">Media</td>
+                            <td tabindex="0">Exigente (requiere abrasivos de diamante)</td>
+                        </tr>
+                    </tbody>
+
+                    <!-- Pie de tabla con resumen -->
+                    <tfoot>
+                        <tr>
+                            <th scope="row">Referencia</th>
+                            <td colspan="5">Valores medios tras tratamiento térmico normalizado de fábrica (3 aleaciones analizadas).</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================================
+         5. PIE DE PÁGINA COMÚN
+         ===================================================================== -->
+    <footer>
+        <p>&copy; 2026 Sendero Norte - Proyecto LMSGI (1.º ASIX) | <a href="contacto.html">Contacto</a></p>
+    </footer>
+
+</body>
+</html>

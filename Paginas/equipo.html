@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- =====================================================================
+         1. METADATOS BÁSICOS, OPEN GRAPH Y JSON-LD (Actividad C3 y Tema 3.2)
+         ===================================================================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipo Esencial de Campo - Sendero Norte</title>
+    <meta name="description" content="Inventario y catálogo de herramientas esenciales de corte, fuego y refugio para bushcraft.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Equipo Esencial de Campo - Sendero Norte">
+    <meta property="og:description" content="Herramientas y material técnico clasificado para salidas seguras al monte.">
+
+    <!-- Metadatos estructurados JSON-LD verificables en validator.schema.org (Tema 3.2) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Equipo Esencial de Campo - Sendero Norte",
+      "description": "Selección técnica de herramientas de corte, fuego y refugio para actividades al aire libre.",
+      "author": {
+        "@type": "Person",
+        "name": "Sendero Norte (1.º ASIX)"
+      },
+      "datePublished": "2026-10-20",
+      "image": "../Imagenes/Hacha1.webp",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+    </script>
+
+    <link rel="stylesheet" href="../css/estilos-formulario.css">
+</head>
+<body>
+
+    <!-- =====================================================================
+         2. ACCESIBILIDAD: ENLACE DE SALTO AL CONTENIDO
+         ===================================================================== -->
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- =====================================================================
+         3. CABECERA Y MENÚ DE NAVEGACIÓN UNIFICADO
+         ===================================================================== -->
+    <header>
+        <h1>Sendero Norte</h1>
+        <p>Autosuficiencia técnica y divulgación responsable en la naturaleza</p>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="equipo.html" class="menu-activo" aria-current="page">Equipo</a></li>
+                <li><a href="comparativa-acero.html">Comparativa de Aceros</a></li>
+                <li><a href="equipamiento-alta.html">Nuevo Equipo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- =====================================================================
+         4. CONTENIDO PRINCIPAL: LISTADO DE EQUIPAMIENTO (Actividad 3)
+         ===================================================================== -->
+    <main id="contenido-principal">
+        <section>
+            <h2>Herramientas y Material Técnico</h2>
+            <p>Selección técnica de material estructurado para garantizar la autosuficiencia en el monte. Puedes <a href="equipamiento-alta.html">registrar un nuevo elemento</a> en el catálogo.</p>
+
+            <!-- Bloque 1: Herramientas de corte + Recurso multimedia (Actividad 6 / C4 / Tema 3.2) -->
+            <article>
+                <h3>Herramientas de corte</h3>
+                <figure>
+                    <picture>
+                        <source srcset="../Imagenes/Hacha1.webp" type="image/webp">
+                        <img src="../Imagenes/Hacha1.webp" alt="Hacha de mano compacta con mango de madera y filo forjado para desbaste y corte de leña" width="400" height="250" loading="lazy">
+                    </picture>
+                    <figcaption>Figura 1: Hacha de mano con filo forjado para trabajos pesados en campamento. (Autoría propia · Licencia CC BY-SA 4.0).</figcaption>
+                </figure>
+                <p>Piezas indispensables para procesar madera y leña. Consulta la <a href="cuchillo-mora.html">Ficha técnica detallada del Morakniv Garberg</a> y la <a href="comparativa-acero.html">Tabla comparativa de aceros</a>.</p>
+            </article>
+
+            <!-- Bloque 2: Herramientas de fuego -->
+            <article>
+                <h3>Herramientas de fuego</h3>
+                <p>Material de ignición de emergencia: barras de ferrocerio Mischmetal de 12 mm, yescas resinosas de pino (<em>fatwood</em>) y kits de chispa por percusión.</p>
+            </article>
+
+            <!-- Bloque 3: Refugio e hidratación + Enlace a edición de ficha -->
+            <article>
+                <h3>Refugio e hidratación</h3>
+                <p>Protección térmica y vivac: lonas tarp de Silnylon 3x3, cordinos de paracord militar 550 y recipientes de cocción en acero inoxidable.</p>
+                <p><a href="equipamiento-edicion.html">Editar ficha de inventario (REF-101: Tarp Silnylon 3x3m) &rarr;</a></p>
+            </article>
+        </section>
+    </main>
+
+    <!-- =====================================================================
+         5. PIE DE PÁGINA COMÚN
+         ===================================================================== -->
+    <footer>
+        <p>&copy; 2026 Sendero Norte - Proyecto LMSGI (1.º ASIX) | <a href="contacto.html">Contacto</a></p>
+    </footer>
+
+</body>
+</html>
