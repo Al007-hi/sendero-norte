@@ -30,6 +30,8 @@
     }
     </script>
 
+    <!-- Hoja de estilos principal (Tema 5.1 y 5.2) y estilos de formulario -->
+    <link rel="stylesheet" href="../css/estilos.css">
     <link rel="stylesheet" href="../css/estilos-formulario.css">
 </head>
 <body>
@@ -57,15 +59,17 @@
     </header>
 
     <!-- =====================================================================
-         4. CONTENIDO PRINCIPAL: LISTADO DE EQUIPAMIENTO (Actividad 3)
+         4. CONTENIDO PRINCIPAL: LISTADO DE EQUIPAMIENTO (Actividad 3 y Tema 5.2)
          ===================================================================== -->
     <main id="contenido-principal">
         <section>
             <h2>Herramientas y Material Técnico</h2>
             <p>Selección técnica de material estructurado para garantizar la autosuficiencia en el monte. Puedes <a href="equipamiento-alta.html">registrar un nuevo elemento</a> en el catálogo.</p>
 
-            <!-- Bloque 1: Herramientas de corte + Recurso multimedia (Actividad 6 / C4 / Tema 3.2) -->
-            <article>
+            <!-- Bloque 1: Herramientas de corte (tarjeta destacada + estados de botones) -->
+            <article class="card" data-state="featured" tabindex="0">
+                <span class="badge" data-state="info">Esencial</span>
+                <span class="badge" data-state="warning">Mantenimiento medio</span>
                 <h3>Herramientas de corte</h3>
                 <figure>
                     <picture>
@@ -75,19 +79,30 @@
                     <figcaption>Figura 1: Hacha de mano con filo forjado para trabajos pesados en campamento. (Autoría propia · Licencia CC BY-SA 4.0).</figcaption>
                 </figure>
                 <p>Piezas indispensables para procesar madera y leña. Consulta la <a href="cuchillo-mora.html">Ficha técnica detallada del Morakniv Garberg</a> y la <a href="comparativa-acero.html">Tabla comparativa de aceros</a>.</p>
+
+                <!-- Demostración de estados de botones (Tema 5.2) -->
+                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem;">
+                    <a href="cuchillo-mora.html" class="btn btn-primary" data-state="default">Ver ficha</a>
+                    <button type="button" class="btn" data-state="hover">Hover</button>
+                    <button type="button" class="btn" data-state="active">Activo</button>
+                    <button type="button" class="btn" data-state="disabled" disabled>Bloqueado</button>
+                    <button type="button" class="btn" data-state="loading">Cargando...</button>
+                </div>
             </article>
 
             <!-- Bloque 2: Herramientas de fuego -->
-            <article>
+            <article class="card" data-state="default">
+                <span class="badge" data-state="info">Esencial</span>
                 <h3>Herramientas de fuego</h3>
                 <p>Material de ignición de emergencia: barras de ferrocerio Mischmetal de 12 mm, yescas resinosas de pino (<em>fatwood</em>) y kits de chispa por percusión.</p>
             </article>
 
             <!-- Bloque 3: Refugio e hidratación + Enlace a edición de ficha -->
-            <article>
+            <article class="card" data-state="default">
+                <span class="badge" data-state="warning">Revisión periódica</span>
                 <h3>Refugio e hidratación</h3>
                 <p>Protección térmica y vivac: lonas tarp de Silnylon 3x3, cordinos de paracord militar 550 y recipientes de cocción en acero inoxidable.</p>
-                <p><a href="equipamiento-edicion.html">Editar ficha de inventario (REF-101: Tarp Silnylon 3x3m) &rarr;</a></p>
+                <p><a href="equipamiento-edicion.html" class="btn btn-secondary" data-state="default">Editar ficha REF-101 &rarr;</a></p>
             </article>
         </section>
     </main>

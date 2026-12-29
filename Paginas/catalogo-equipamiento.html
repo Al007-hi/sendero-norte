@@ -3,53 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catálogo de Equipamiento - Breath of the Wild</title>
+    <title>Catálogo de Equipamiento - Sendero Norte</title>
+    <meta name="description" content="Catálogo de herramientas de corte, fuego, refugio y cocina de Sendero Norte.">
+
+    <link rel="stylesheet" href="../css/estilos.css">
 </head>
 <body>
 
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
     <header>
-        <h1>Breath of the Wild</h1>
-        <p>Catálogo de Equipamiento y Herramientas</p>
-        <nav>
+        <h1>Sendero Norte</h1>
+        <p>Autosuficiencia técnica y divulgación responsable en la naturaleza</p>
+        <nav aria-label="Navegación principal">
             <ul>
                 <li><a href="../index.html">Inicio</a></li>
-                <li><a href="catalogo-equipamiento.html">Catálogo de Equipamiento</a></li>
-                <li><a href="catalogo-flora.html">Catálogo de Flora</a></li>
+                <li><a href="equipo.html">Equipo</a></li>
+                <li><a href="comparativa-acero.html">Comparativa de Aceros</a></li>
+                <li><a href="equipamiento-alta.html">Nuevo Equipo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main id="contenido-principal">
         <section>
             <h2>Listado de Herramientas de Bushcraft</h2>
-            <p>Aquí irá el equipamiento de herramientas. Las iré añadiendo progresivamente.</p>
+            <p>Aquí tienes el catálogo de herramientas clasificado por categorías de uso en campo.</p>
 
-            <article>
+            <article class="card" data-state="featured" tabindex="0">
+                <span class="badge" data-state="info">Corte</span>
                 <h3>Herramientas de corte</h3>
 
-                    <figure>
-                        <img src="../Imagenes/Hacha1.webp" alt="Hacha de supervivencia">
-                        <figcaption>Hacha de supervivencia</figcaption>
-                    </figure>
+                <figure>
+                    <img src="../Imagenes/Hacha1.webp" alt="Hacha de supervivencia">
+                    <figcaption>Hacha de supervivencia</figcaption>
+                </figure>
 
                 <p>Espacio reservado para cuchillos, hachas y sierras plegables.</p>
+                <p>
+                    <a href="cuchillo-mora.html" class="btn btn-primary" data-state="default">Ver ficha Morakniv</a>
+                    <a href="comparativa-acero.html" class="btn btn-secondary" data-state="default">Comparativa de aceros</a>
+                </p>
             </article>
 
-            <article>
-                <h3>[herramientas de fuego]</h3>
+            <article class="card" data-state="default">
+                <span class="badge" data-state="warning">Fuego</span>
+                <h3>Herramientas de fuego</h3>
                 <p>Espacio reservado para ferrocerios, yesca y mecheros de supervivencia.</p>
             </article>
 
-            <article>
-                <h3>[herramientas de refugio y cocina]</h3>
-                <p>Espacio reservado para tarps, cuerdas, ollas y cantiploras.</p>
+            <article class="card" data-state="default">
+                <span class="badge" data-state="info">Refugio y cocina</span>
+                <h3>Herramientas de refugio y cocina</h3>
+                <p>Espacio reservado para tarps, cuerdas, ollas y cantimploras.</p>
             </article>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Breath of the Wild - Proyecto LMSGI</p>
+        <p>&copy; 2026 Sendero Norte - Proyecto LMSGI (1.º ASIX) | <a href="contacto.html">Contacto</a></p>
     </footer>
 
 </body>
 </html>
+
+
