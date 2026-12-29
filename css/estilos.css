@@ -11,6 +11,7 @@
   --color-text: #1f2933;          /* Texto principal (alto contraste) */
   --color-muted: #52606d;         /* Texto secundario, pies de foto, metadatos */
   --color-border: #d9e2ec;        /* Líneas y bordes sutiles */
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.08); /* Sombra ligera para tarjetas y elementos flotantes */
 
   /* Espaciado (múltiplos de 4px = 0.25rem) */
   --spacing-xs: 0.25rem;  /* 4px */
@@ -115,7 +116,7 @@ article,
   border-radius: var(--border-radius);
   padding: var(--spacing-lg);
   margin-bottom: var(--spacing-md);
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-card);
 }
 
 /* Tablas técnicas (comparativa-acero.html) */
@@ -212,7 +213,6 @@ footer {
   cursor: not-allowed;
 }
 
-/* Estado extra para el punto de Transferencia del vídeo */
 .btn[data-state="loading"] {
   opacity: 0.85;
   cursor: wait;
@@ -246,7 +246,7 @@ footer {
   opacity: 0.6;
 }
 
-/* Soporte para Dark Mode (útil para el cierre del vídeo) */
+/* Soporte para Dark Mode */
 @media (prefers-color-scheme: dark) {
   :root {
     --color-bg: #121714;
